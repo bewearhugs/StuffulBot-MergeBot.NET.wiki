@@ -1,4 +1,4 @@
-##Custom Dropdown Tab and Startup Popup
+#Custom Dropdown Tab and Startup Popup
 
 **_Please let me know if you think of a more elegant solution! - Discord: @bewearhugs#6969_**
 
