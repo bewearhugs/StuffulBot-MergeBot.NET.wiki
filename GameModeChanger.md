@@ -7,6 +7,7 @@ Upon booting the exe the following popup should show up
 ![GameModePopup](https://media.discordapp.net/attachments/861058349621444648/967503425543745566/unknown.png)
 
 Logic flow is thus: 
+
 Click Exe -> Popup -> Select No for initial Boot -> Use Dropdown Menu to change game if needed -> Popup -> Select Yes to reboot Exe -> Popup -> Select No to boot in intended game mode finally
 
 So essentially the only time you should click yes is when changing game in the dropdown menu
